@@ -1,0 +1,47 @@
+# -------------------------
+# Core node & package stuff
+# -------------------------
+node_modules
+pnpm-lock.yaml
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+*.env
+apps/*/.env
+
+# -------------------------
+# Build outputs
+# -------------------------
+dist
+build
+apps/*/dist
+apps/*/build
+
+# -------------------------
+# Prisma
+# -------------------------
+apps/api/src/generated/
+apps/api/prisma/migrations/
+
+# -------------------------
+# Expo / React Native
+# -------------------------
+apps/mobile/.expo
+apps/mobile/.expo-shared
+apps/mobile/android
+apps/mobile/ios
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -------------------------
+# MacOS
+# -------------------------
+.DS_Store
